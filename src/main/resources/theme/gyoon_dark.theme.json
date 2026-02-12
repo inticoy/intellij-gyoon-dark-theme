@@ -1,0 +1,233 @@
+{
+  "name": "Gyoon Dark",
+  "dark": true,
+  "author": "inticoy",
+  "editorScheme": "/theme/gyoon_dark.xml",
+  "ui": {
+    "*": {
+      "background": "#2d3b43",
+      "foreground": "#ffffffc0",
+      "selectionBackground": "#ffffff40",
+      "selectionForeground": "#ffffff",
+      "disabledBackground": "#2d3b43",
+      "disabledForeground": "#ffffff40",
+      "inactiveBackground": "#2d3b43",
+      "borderColor": "#ffffff10",
+      "separatorColor": "#ffffff10",
+      "focusColor": "#ffffff46",
+      "focusedBorderColor": "#ffffff46"
+    },
+    "Panel.background": "#212b30",
+    "MainToolbar.background": "#2d3b43",
+    "TitlePane.background": "#2d3b43",
+    "Editor.background": "#354550",
+    "EditorTabs": {
+      "background": "#2d3b43",
+      "underlinedTabBackground": "#354550",
+      "underlineColor": "#ffd700",
+      "underlineHeight": 2,
+      "hoverBackground": "#ffffff10",
+      "inactiveColoredFileBackground": "#2c3a42"
+    },
+    "ToolWindow": {
+      "Header": {
+        "background": "#2d3b43",
+        "inactiveBackground": "#2d3b43"
+      },
+      "HeaderTab": {
+        "selectedBackground": "#ffffff20",
+        "hoverBackground": "#ffffff10",
+        "underlineColor": "#ffd700"
+      },
+      "background": "#2d3b43",
+      "Button.selectedBackground": "#ffffff20",
+      "Button.hoverBackground": "#ffffff10"
+    },
+    "StatusBar": {
+      "background": "#2d3b43",
+      "borderColor": "#ffffff10",
+      "hoverBackground": "#ffffff18"
+    },
+    "NavBar": {
+      "borderColor": "#ffffff10"
+    },
+    "List": {
+      "background": "#2d3b43",
+      "selectionBackground": "#ffffff40",
+      "selectionForeground": "#ffffff",
+      "selectionInactiveBackground": "#ffffff20",
+      "hoverBackground": "#ffffff10",
+      "hoverInactiveBackground": "#ffffff10"
+    },
+    "Tree": {
+      "background": "#2d3b43",
+      "selectionBackground": "#ffffff40",
+      "selectionForeground": "#ffffff",
+      "selectionInactiveBackground": "#ffffff20",
+      "hoverBackground": "#ffffff10",
+      "rowHeight": 24
+    },
+    "Table": {
+      "background": "#2d3b43",
+      "stripeColor": "#ffffff08",
+      "selectionBackground": "#ffffff40",
+      "selectionForeground": "#ffffff",
+      "hoverBackground": "#ffffff10",
+      "gridColor": "#ffffff10"
+    },
+    "ScrollBar": {
+      "Mac": {
+        "thumbColor": "#ffffff20",
+        "thumbBorderColor": "#ffffff20",
+        "hoverThumbColor": "#ffffff40",
+        "hoverThumbBorderColor": "#ffffff40"
+      },
+      "thumbColor": "#ffffff20",
+      "thumbBorderColor": "#ffffff20",
+      "hoverThumbColor": "#ffffff40",
+      "hoverThumbBorderColor": "#ffffff40",
+      "trackColor": "#33434e",
+      "background": "#33434e"
+    },
+    "Button": {
+      "default": {
+        "startBackground": "#ffffff40",
+        "endBackground": "#ffffff40",
+        "foreground": "#ffffff",
+        "focusedBorderColor": "#ffffff46",
+        "startBorderColor": "#ffffff30",
+        "endBorderColor": "#ffffff30"
+      },
+      "startBackground": "#ffffff28",
+      "endBackground": "#ffffff28",
+      "foreground": "#ffffff",
+      "startBorderColor": "#ffffff20",
+      "endBorderColor": "#ffffff20"
+    },
+    "ComboBox": {
+      "background": "#3c4c55",
+      "nonEditableBackground": "#3c4c55",
+      "ArrowButton.background": "#3c4c55",
+      "selectionBackground": "#ffffff40"
+    },
+    "TextField": {
+      "background": "#384a56",
+      "selectionBackground": "#ffffff40",
+      "selectionForeground": "#ffffff"
+    },
+    "TextArea": {
+      "background": "#384a56"
+    },
+    "SearchEverywhere": {
+      "Header.background": "#29343b",
+      "SearchField.background": "#384a56",
+      "Tab.selectedBackground": "#ffffff40",
+      "Tab.selectedForeground": "#ffffff"
+    },
+    "Popup": {
+      "background": "#29343b",
+      "Header.activeBackground": "#263238",
+      "Header.inactiveBackground": "#263238",
+      "borderColor": "#ffffff10",
+      "separatorColor": "#ffffff1a"
+    },
+    "CompletionPopup": {
+      "background": "#313f47",
+      "selectionBackground": "#ffffff3c",
+      "matchForeground": "#a1fb00",
+      "foreground": "#ffffffb3"
+    },
+    "ProgressBar": {
+      "progressColor": "#2fc910",
+      "indeterminateStartColor": "#2fc910",
+      "indeterminateEndColor": "#ffd700",
+      "trackColor": "#ffffff20"
+    },
+    "Notification": {
+      "background": "#263238",
+      "borderColor": "#ffffff10",
+      "errorBackground": "#3d2020",
+      "errorBorderColor": "#ff513440",
+      "errorForeground": "#ffffffcf"
+    },
+    "NotificationToolWindow": {
+      "newNotification.background": "#263238",
+      "informativeForeground": "#75beff",
+      "warningForeground": "#cca700",
+      "errorForeground": "#f48771"
+    },
+    "SearchMatch": {
+      "startBackground": "#ffa34295",
+      "endBackground": "#ffa34295"
+    },
+    "Debugger": {
+      "ChangeValue.background": "#253036"
+    },
+    "ActionButton": {
+      "hoverBackground": "#ffffff20",
+      "pressedBackground": "#ffffff30",
+      "hoverBorderColor": "#ffffff00"
+    },
+    "ToolBar.background": "#2d3b43",
+    "Spinner.background": "#384a56",
+    "Link.activeForeground": "#7bd7d3",
+    "Link.hoverForeground": "#7bd7d3",
+    "Link.pressedForeground": "#7bd7d3",
+    "Link.visitedForeground": "#7bd7d3",
+    "ParameterInfo.background": "#313f47",
+    "ParameterInfo.foreground": "#ffffffb3",
+    "ParameterInfo.currentParameterForeground": "#ffd700",
+    "GotItTooltip.background": "#263238",
+    "Counter.background": "#713b25",
+    "Counter.foreground": "#ffffff",
+    "Banner.infoBackground": "#2d3b43",
+    "Banner.warningBackground": "#3d3520",
+    "Banner.errorBackground": "#3d2020",
+    "Borders.color": "#ffffff10",
+    "Borders.ContrastBorderColor": "#ffffff10",
+    "VersionControl.Log.Commit.currentBranchBackground": "#ffffff10",
+    "VersionControl.GitLog.headIconColor": "#ffd700",
+    "VersionControl.GitLog.localBranchIconColor": "#72db5c",
+    "VersionControl.GitLog.remoteBranchIconColor": "#7bd7d3",
+    "VersionControl.GitLog.tagIconColor": "#e2c08d",
+    "VersionControl.FileHistory.Commit.selectedBranchBackground": "#ffffff20",
+    "FileColor.Yellow": "#45403520",
+    "FileColor.Green": "#35453520",
+    "FileColor.Blue": "#35404520",
+    "FileColor.Violet": "#40354520",
+    "FileColor.Orange": "#45403020",
+    "FileColor.Rose": "#45353520"
+  },
+  "icons": {
+    "ColorPalette": {
+      "Actions.Grey": "#ffffff80",
+      "Actions.Red": "#ff5134",
+      "Actions.Yellow": "#ffd700",
+      "Actions.Green": "#72db5c",
+      "Actions.Blue": "#72afe6",
+      "Actions.GreyInline": "#ffffff60",
+      "Actions.GreyInline.Dark": "#ffffff40",
+      "Objects.Grey": "#ffffff80",
+      "Objects.RedStatus": "#ff5134",
+      "Objects.Red": "#ff5134",
+      "Objects.Pink": "#d670d6",
+      "Objects.Yellow": "#ffd700",
+      "Objects.Green": "#72db5c",
+      "Objects.Blue": "#72afe6",
+      "Objects.Purple": "#bc3fbc",
+      "Objects.BlackText": "#ffffff",
+      "Objects.YellowDark": "#c4a600",
+      "Objects.GreenAndroid": "#6da100",
+      "Checkbox.Background.Default": "#3c4c55",
+      "Checkbox.Background.Selected": "#ffd700",
+      "Checkbox.Background.Disabled": "#2d3b43",
+      "Checkbox.Foreground.Selected": "#000000",
+      "Checkbox.Foreground.Disabled": "#ffffff40",
+      "Checkbox.Border.Default": "#ffffff30",
+      "Checkbox.Border.Selected": "#ffd700",
+      "Checkbox.Border.Disabled": "#ffffff20",
+      "Checkbox.Focus.Wide": "#ffd70060",
+      "Checkbox.Focus.Thin": "#ffd700"
+    }
+  }
+}

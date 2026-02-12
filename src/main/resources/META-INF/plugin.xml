@@ -1,0 +1,24 @@
+<idea-plugin>
+    <id>com.github.inticoy.gyoon-dark-theme</id>
+    <name>Gyoon Dark Theme</name>
+    <vendor email="inticoy@gmail.com" url="https://github.com/inticoy">inticoy</vendor>
+
+    <description><![CDATA[
+    <h2>Gyoon Dark Theme</h2>
+    <p>A carefully crafted dark theme for JetBrains IDEs with a rich color palette optimized for readability and long coding sessions.</p>
+    <ul>
+        <li>Dark teal-grey editor background</li>
+        <li>Gold keywords, lime green functions, green classes</li>
+        <li>Cyan strings, light blue variables, tan parameters</li>
+        <li>Supports all JetBrains IDEs (IntelliJ, WebStorm, PyCharm, etc.)</li>
+    </ul>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="com.github.inticoy.gyoon-dark-theme"
+                       path="/theme/gyoon_dark.theme.json"/>
+        <bundledColorScheme path="/theme/gyoon_dark"/>
+    </extensions>
+</idea-plugin>

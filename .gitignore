@@ -1,2 +1,16 @@
-node_modules
-*.vsix
+# Gradle
+build/
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ Platform Plugin
+.intellijPlatform/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,9 +1,12 @@
-# Change Log
+# Changelog
 
-All notable changes to the "gyoon-dark-theme" extension will be documented in this file.
+All notable changes to the "Gyoon Dark Theme" plugin will be documented in this file.
 
-Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
+## [1.0.0] - 2024
 
-## [Unreleased]
-
-- Initial release
+### Added
+- Initial IntelliJ platform release
+- Full UI theme (Darcula-based dark theme)
+- Editor color scheme with custom syntax highlighting
+- Support for all JetBrains IDEs (IntelliJ IDEA, WebStorm, PyCharm, GoLand, etc.)
+- Ported from VS Code Gyoon Dark Theme
